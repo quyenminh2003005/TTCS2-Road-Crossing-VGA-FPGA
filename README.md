@@ -81,3 +81,8 @@ Nếu No Signal: kiểm tra input VGA, dây HS/VS, pin J1/J2, đúng bitstream v
 - Tham khảo cách tổ chức project: https://github.com/zuri1476/TTCS2-Tetris-VGA-FPGA (mã game Tetris không được sao chép).
 
 Kết quả phần cứng chỉ được công nhận sau khi test thật; không ghi kết quả thực nghiệm khi chưa thực hiện.
+## Video demo thực tế
+
+Video minh họa trò chơi Road Crossing chạy trên kit FPGA Arty A7-35T và màn hình VGA.
+
+[Xem video demo trên Google Drive](https://drive.google.com/file/d/1dxhqKyT7rhY0gHqUo783zIzvm6DOzUV-/view?usp=sharing)
