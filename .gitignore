@@ -1,0 +1,8 @@
+build/
+sim_work/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
