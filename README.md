@@ -86,3 +86,6 @@ Kết quả phần cứng chỉ được công nhận sau khi test thật; khôn
 Video minh họa trò chơi Road Crossing chạy trên kit FPGA Arty A7-35T và màn hình VGA.
 
 [Xem video demo trên Google Drive](https://drive.google.com/file/d/1dxhqKyT7rhY0gHqUo783zIzvm6DOzUV-/view?usp=sharing)
+## Báo cáo đề tài
+
+[Xem và tải báo cáo Thực tập cơ sở 2 (PDF)](./Bao_cao_TTCS2_DT070136.pdf)
